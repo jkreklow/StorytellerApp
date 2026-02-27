@@ -1,0 +1,13 @@
+[project]
+name = "storytellerapp"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "dotenv>=0.9.9",
+    "langchain-core>=1.2.16",
+    "langchain-groq>=1.1.2",
+    "shiny>=1.5.1",
+    "uuid>=1.30",
+]

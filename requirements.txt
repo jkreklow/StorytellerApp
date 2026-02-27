@@ -1,9 +1,5 @@
 shiny
 langchain_groq
 dotenv
-langchain_core.prompts
-langchain_core.runnables
-langchain_core.chat_history
+langchain_core
 uuid
-os
-re
